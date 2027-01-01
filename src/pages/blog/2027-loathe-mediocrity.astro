@@ -1,0 +1,203 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="2027 - loathe mediocrity - Blog - Zain Mobarik">
+  <h1>2027 - <s>hate average</s>, loathe mediocrity</h1>
+  <p class="author">1st January 2027</p>
+
+  <p>This year was really fun. Sometimes it's hard to take a step back and be grateful for all the things I got to experience. In fact, so much happened I need my camera roll to even remember – that has to be a sign of a busy year, eh?</p>
+
+  <p>Let's take a quick trip down memory lane.</p>
+
+  <div class="months">
+    <div class="months-track" tabindex="0" role="region" aria-label="2026 month by month">
+      <section class="month">
+        <h3>Jan</h3>
+        <ul>
+          <li>SF for a month</li>
+          <li>My first Waymo ride</li>
+          <li>incident.io Revenue Kick-Off</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>Feb</h3>
+        <ul>
+          <li>First time in Dublin</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>March</h3>
+        <ul>
+          <li>Ramadan!</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>April</h3>
+        <ul>
+          <li>Redwood on a panel</li>
+          <li>Went on the ETN show</li>
+          <li>Primrose Hill footy and sunset</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>May</h3>
+        <ul>
+          <li>Seattle for the incident offsite</li>
+          <li>Met my best friend's newborn son</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>June</h3>
+        <ul>
+          <li>Retreat #1 with the boys in Seven Sisters</li>
+          <li>Redwood batch kicked off</li>
+          <li>Wedding #1 of the year</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>July</h3>
+        <ul>
+          <li>Berlin to speak on a panel</li>
+          <li>World Cup games at friends' places</li>
+          <li>Wedding #2 of the year</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>Aug</h3>
+        <ul>
+          <li>Secondary school reunion</li>
+          <li>Wedding #3 of the year</li>
+          <li>Birthday dinner with my parents and grandparents</li>
+          <li>Tourist day out in London with friends from SF</li>
+          <li>First solo trip to Slovenia, rented a car</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>Sept</h3>
+        <ul>
+          <li>Retreat #2 with the boys, in a yurt in the Cotswolds</li>
+          <li>Redwood Demo Day</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>Oct</h3>
+        <ul>
+          <li>A friend's NYC leaving party</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>Nov</h3>
+        <ul>
+          <li>Treasure hunt across London with work</li>
+          <li>Celebrated a friend's wedding announcement</li>
+        </ul>
+      </section>
+      <section class="month">
+        <h3>Dec</h3>
+        <ul>
+          <li>McKinsey reunion dinner</li>
+          <li>incident.io Christmas party</li>
+          <li>Skiing in Italy with the bro</li>
+          <li>Oman with the fam</li>
+        </ul>
+      </section>
+    </div>
+    <div class="months-nav">
+      <button type="button" data-dir="-1" aria-label="Earlier months">←</button>
+      <button type="button" data-dir="1" aria-label="Later months">→</button>
+    </div>
+  </div>
+
+  <p>It's kind of crazy that just the highlights of each month took a total of 4 pages to write (wrote the mems out in more detail in my journal!). I almost can't believe how much of this I never chased or planned for – the spontaneous trips, the weddings, the hangouts, the life celebrations.</p>
+
+  <p>Surely this is true richness – having companionship and people to enjoy this journey with.</p>
+
+  <p>After all this, I just think to myself, how can I ever complain or feel alone or unloved.</p>
+
+  <p>The energy, love, friendship I've been blessed with in 2026 fuels me to never settle, it fuels me to loathe mediocrity. Everything I touch in 2027 will have 177% behind it. I want to wake up every day despising the thought of being average → everything, I believe, is downstream of this.</p>
+
+  <h2>My mantra for 2027</h2>
+
+  <p><s>hate average</s>, loathe mediocrity.</p>
+
+  <style>
+    .months {
+      margin: 25px 0;
+    }
+
+    .months-track {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .months-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .month {
+      /* Two and a bit cards fit, so the cut-off one shows there is more. */
+      flex: 0 0 min(300px, 80%);
+      box-sizing: border-box;
+      padding: 16px;
+      border: 1px solid #ddd;
+      scroll-snap-align: start;
+    }
+
+    .month h3 {
+      margin-top: 0;
+    }
+
+    .month ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .months-nav {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .months-nav button {
+      padding: 4px 14px;
+      border: 1px solid #ddd;
+      background: #fff;
+      color: #0000EE;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .months-nav button:disabled {
+      color: #bbb;
+      cursor: default;
+    }
+  </style>
+
+  <script>
+    const track = document.querySelector<HTMLElement>('.months-track')!;
+    const buttons = document.querySelectorAll<HTMLButtonElement>('.months-nav button');
+
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      buttons.forEach((b) => {
+        b.disabled = b.dataset.dir === '-1' ? track.scrollLeft <= 1 : track.scrollLeft >= max - 1;
+      });
+    };
+
+    buttons.forEach((b) =>
+      b.addEventListener('click', () => {
+        const step = track.querySelector<HTMLElement>('.month')!.offsetWidth + 12;
+        track.scrollBy({ left: Number(b.dataset.dir) * step, behavior: 'smooth' });
+      })
+    );
+    track.addEventListener('scroll', update);
+    window.addEventListener('resize', update);
+    update();
+  </script>
+
+</Layout>
